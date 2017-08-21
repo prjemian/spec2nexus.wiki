@@ -36,6 +36,9 @@ release notes ([[example||releasenotes__2017-07-bugfixes]]).
    - example: `python ./create_release_notes.py 2017.711.0 "2017-09 release" | tee release.txt`
    - reference new release notes on master [[Release Notes|Release-Notes]] page: (newest release first)
 2. push to PyPI
+   - TODO
 2. build for conda, all platforms
+   - TODO
 2. push to anaconda.org
+   - TODO
 2. close the milestone
