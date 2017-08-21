@@ -26,10 +26,16 @@ release notes ([[example||releasenotes__2017-07-bugfixes]]).
    - or merge, close, or reassign to different milestone(s)
 2. resolve issues for milestone
    - close or reassign to different milestone(s)
+2. verify that all [unit tests are successful](https://travis-ci.org/prjemian/spec2nexus) in all configurations tested
+2. update the file `CHANGES.rst`
 2. Commit the changes into the repository and note the GitHub commit code (SHA)
 2. Create a tag from that commit using the chosen version string (such as `2017-07`)
 2. Create a release from that tag using the same version string (such as `2017-07`)
 2. generate new wiki page for the release notes
    - use `create_release_notes.py` script
-2. reference new release notes on master [[Release Notes|Release-Notes]] page: (newest release first)
+   - example: `python ./create_release_notes.py 2017.711.0 "2017-09 release" | tee release.txt`
+   - reference new release notes on master [[Release Notes|Release-Notes]] page: (newest release first)
+2. push to PyPI
+2. build for conda, all platforms
+2. push to anaconda.org
 2. close the milestone
