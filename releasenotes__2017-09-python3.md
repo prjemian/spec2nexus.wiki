@@ -11,7 +11,7 @@ Commits |  29
 
 ### Tags
 
-* [bffcbba](https://github.com/prjemian/spec2nexus/releases/tag/2017.901.0) 2017.901.0: Python 3 now supported
+* [5b3f849](https://github.com/prjemian/spec2nexus/releases/tag/2017.901.4) 2017.901.4: Python 3 now supported
 
 ### Pull Requests
 
