@@ -39,6 +39,5 @@ release notes ([[example||releasenotes__2017-07-bugfixes]]).
    - The `pypi.bat` file has the command to push to PyPI
    - command: `python setup.py  sdist bdist_wheel upload`
 2. build for conda, all platforms, and push to anaconda.org
-   - The conda build should be done from a fresh sandbox (disposable) copy of the GitHub master
-   - The `conda-recipe/README.md` file describes the conda package build process.
+   - Run the script `conda-build.sh` (bash script) from a *linux-64* host architecture.
 2. close the milestone
