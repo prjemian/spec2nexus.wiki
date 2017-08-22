@@ -36,9 +36,9 @@ release notes ([[example||releasenotes__2017-07-bugfixes]]).
    - example: `python ./create_release_notes.py 2017.711.0 "2017-09 release" | tee release.txt`
    - reference new release notes on master [[Release Notes|Release-Notes]] page: (newest release first)
 2. push to PyPI
-   - TODO
-2. build for conda, all platforms
-   - TODO
-2. push to anaconda.org
-   - TODO
+   - The `pypi.bat` file has the command to push to PyPI
+   - command: `python setup.py  sdist bdist_wheel upload`
+2. build for conda, all platforms, and push to anaconda.org
+   - The conda build should be done from a fresh sandbox (disposable) copy of the GitHub master
+   - The `conda-recipe/README.md` file describes the conda package build process.
 2. close the milestone
