@@ -1,5 +1,15 @@
 ## v2.1.0
 
+It takes a couple steps to upgrade an existing conda installation from version 2017.nnnn to newer version 2.1.0
+
+- add a declaration of `spec2nexus < 2000` in the `conda-meta/pinned` file in the conda environment
+- `conda update -c prjemian spec2nexus` (should change to 2.1.0)
+
+It may still be necessary to uninstall and reinstall spec2nexus to effect an update:
+
+	conda uninstall -y spec2nexus
+	conda install -c prjemian spec2nexus
+
 **milestone**: [v2.1.0](https://api.github.com/repos/prjemian/spec2nexus/milestones/8)
 
 section | number
