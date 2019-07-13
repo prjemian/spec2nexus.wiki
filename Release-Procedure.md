@@ -35,9 +35,6 @@ release notes ([[example||releasenotes__2017-07-bugfixes]]).
    - use `create_release_notes.py` script
    - example: `python ./create_release_notes.py 2017.711.0 "2017-09 release" | tee release.txt`
    - reference new release notes on master [[Release Notes|Release-Notes]] page: (newest release first)
-2. push to PyPI
-   - The `pypi.bat` file has the command to push to PyPI
-   - command: `python setup.py  sdist bdist_wheel upload`
-2. build for conda, all platforms, and push to anaconda.org
-   - Run the script `conda-build.sh` (bash script) from a *linux-64* host architecture.
+2. build wheel and push to PyPI, build for conda (no-arch) and push
+   - All this with the `publish.sh` bash script (only on linux)
 2. close the milestone
