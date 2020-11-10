@@ -1,7 +1,7 @@
 ## 2021.1.8rc1
 
-* **date/time**: 2020-11-10 12:48:14.718300
-* **release**: 2021.1.8rc1
+* **date/time**: 2020-11-10 13:00:27.561259
+* **release**: [2021.1.8rc1](https://github.com/prjemian/spec2nexus/releases/tag/2021.1.8rc1)
 * **documentation**: https://spec2nexus.readthedocs.io
 * **milestone**: [2021.1.8](https://api.github.com/repos/prjemian/spec2nexus/milestones/22)
 
@@ -14,7 +14,7 @@ section | quantity
 
 ### Tags
 
--- none --
+* [2021.1.8rc1](https://github.com/prjemian/spec2nexus/releases/tag/2021.1.8rc1)
 
 ### Pull Requests
 
