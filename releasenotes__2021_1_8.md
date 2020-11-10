@@ -1,21 +1,22 @@
-## 2021.1.8rc4
+## 2021.1.8rc5
 
-* **date/time**: 2020-11-10 14:52:14.154867
-* **release**: [2021.1.8rc4](https://github.com/prjemian/spec2nexus/releases/tag/2021.1.8rc4)
+* **date/time**: 2020-11-10 15:03:46.395898
+* **release**: [2021.1.8rc5](https://github.com/prjemian/spec2nexus/releases/tag/2021.1.8rc5)
 * **documentation**: https://spec2nexus.readthedocs.io
 * **milestone**: [2021.1.8](https://api.github.com/repos/prjemian/spec2nexus/milestones/22)
 
 section | quantity
 -----  |  -----
-[New Tags](#tags) | 4
+[New Tags](#tags) | 5
 [Pull Requests](#pull-requests) | 4
 [Issues](#issues) | 4
-[Commits](#commits) | 50
+[Commits](#commits) | 51
 
 ### Tags
 
 tag | date | commit
 -----  |  -----  |  -----
+[2021.1.8rc5](https://github.com/prjemian/spec2nexus/releases/tag/2021.1.8rc5) | 2020-11-10 | [155eea3](https://github.com/prjemian/spec2nexus/commit/155eea34cb8bfeaaa598b2253febd9ac5a2bdb05)
 [2021.1.8rc4](https://github.com/prjemian/spec2nexus/releases/tag/2021.1.8rc4) | 2020-11-10 | [b50e441](https://github.com/prjemian/spec2nexus/commit/b50e441b032bc743648754f12ef1c839ce36242d)
 [2021.1.8rc3](https://github.com/prjemian/spec2nexus/releases/tag/2021.1.8rc3) | 2020-11-10 | [e894bd7](https://github.com/prjemian/spec2nexus/commit/e894bd7beffd6bfcc141b228819817536e3e1937)
 [2021.1.8rc2](https://github.com/prjemian/spec2nexus/releases/tag/2021.1.8rc2) | 2020-11-10 | [ecad3c4](https://github.com/prjemian/spec2nexus/commit/ecad3c47ed367bf0882f34c117b7509e312ab6c9)
@@ -43,6 +44,7 @@ issue | date | title
 
 commit | date | message
 -----  |  -----  |  -----
+[155eea3](https://github.com/prjemian/spec2nexus/commit/155eea34cb8bfeaaa598b2253febd9ac5a2bdb05) | 2020-11-10 | 2021.1.8rc5
 [b50e441](https://github.com/prjemian/spec2nexus/commit/b50e441b032bc743648754f12ef1c839ce36242d) | 2020-11-10 | 2021.1.8rc4
 [e894bd7](https://github.com/prjemian/spec2nexus/commit/e894bd7beffd6bfcc141b228819817536e3e1937) | 2020-11-10 | 2021.1.8rc3
 [ecad3c4](https://github.com/prjemian/spec2nexus/commit/ecad3c47ed367bf0882f34c117b7509e312ab6c9) | 2020-11-10 | 2021.1.8rc2
