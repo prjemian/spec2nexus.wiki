@@ -1,21 +1,23 @@
-## 2021.1.8rc2
+## 2021.1.8rc4
 
-* **date/time**: 2020-11-10 13:29:59.876675
-* **release**: [2021.1.8rc2](https://github.com/prjemian/spec2nexus/releases/tag/2021.1.8rc2)
+* **date/time**: 2020-11-10 14:52:14.154867
+* **release**: [2021.1.8rc4](https://github.com/prjemian/spec2nexus/releases/tag/2021.1.8rc4)
 * **documentation**: https://spec2nexus.readthedocs.io
 * **milestone**: [2021.1.8](https://api.github.com/repos/prjemian/spec2nexus/milestones/22)
 
 section | quantity
 -----  |  -----
-[New Tags](#tags) | 2
+[New Tags](#tags) | 4
 [Pull Requests](#pull-requests) | 4
 [Issues](#issues) | 4
-[Commits](#commits) | 48
+[Commits](#commits) | 50
 
 ### Tags
 
 tag | date | commit
 -----  |  -----  |  -----
+[2021.1.8rc4](https://github.com/prjemian/spec2nexus/releases/tag/2021.1.8rc4) | 2020-11-10 | [b50e441](https://github.com/prjemian/spec2nexus/commit/b50e441b032bc743648754f12ef1c839ce36242d)
+[2021.1.8rc3](https://github.com/prjemian/spec2nexus/releases/tag/2021.1.8rc3) | 2020-11-10 | [e894bd7](https://github.com/prjemian/spec2nexus/commit/e894bd7beffd6bfcc141b228819817536e3e1937)
 [2021.1.8rc2](https://github.com/prjemian/spec2nexus/releases/tag/2021.1.8rc2) | 2020-11-10 | [ecad3c4](https://github.com/prjemian/spec2nexus/commit/ecad3c47ed367bf0882f34c117b7509e312ab6c9)
 [2021.1.8rc1](https://github.com/prjemian/spec2nexus/releases/tag/2021.1.8rc1) | 2020-11-10 | [3abf244](https://github.com/prjemian/spec2nexus/commit/3abf24481e3a854847a35250f64f75b1a78f0b3f)
 
@@ -41,6 +43,8 @@ issue | date | title
 
 commit | date | message
 -----  |  -----  |  -----
+[b50e441](https://github.com/prjemian/spec2nexus/commit/b50e441b032bc743648754f12ef1c839ce36242d) | 2020-11-10 | 2021.1.8rc4
+[e894bd7](https://github.com/prjemian/spec2nexus/commit/e894bd7beffd6bfcc141b228819817536e3e1937) | 2020-11-10 | 2021.1.8rc3
 [ecad3c4](https://github.com/prjemian/spec2nexus/commit/ecad3c47ed367bf0882f34c117b7509e312ab6c9) | 2020-11-10 | 2021.1.8rc2
 [3abf244](https://github.com/prjemian/spec2nexus/commit/3abf24481e3a854847a35250f64f75b1a78f0b3f) | 2020-11-10 | 2021.1.8rc1
 [064fae0](https://github.com/prjemian/spec2nexus/commit/064fae0cdd671e0a707bc9f227f7a521bed66233) | 2020-11-10 | Merge pull request #224 from prjemian/223-QA-Codacy
