@@ -1,20 +1,23 @@
-## 2021.1.8rc1
+## 2021.1.8rc2
 
-* **date/time**: 2020-11-10 13:00:27.561259
-* **release**: [2021.1.8rc1](https://github.com/prjemian/spec2nexus/releases/tag/2021.1.8rc1)
+* **date/time**: 2020-11-10 13:29:59.876675
+* **release**: [2021.1.8rc2](https://github.com/prjemian/spec2nexus/releases/tag/2021.1.8rc2)
 * **documentation**: https://spec2nexus.readthedocs.io
 * **milestone**: [2021.1.8](https://api.github.com/repos/prjemian/spec2nexus/milestones/22)
 
 section | quantity
 -----  |  -----
-[New Tags](#tags) | 0
+[New Tags](#tags) | 2
 [Pull Requests](#pull-requests) | 4
 [Issues](#issues) | 4
-[Commits](#commits) | 46
+[Commits](#commits) | 48
 
 ### Tags
 
-* [2021.1.8rc1](https://github.com/prjemian/spec2nexus/releases/tag/2021.1.8rc1)
+tag | date | commit
+-----  |  -----  |  -----
+[2021.1.8rc2](https://github.com/prjemian/spec2nexus/releases/tag/2021.1.8rc2) | 2020-11-10 | [ecad3c4](https://github.com/prjemian/spec2nexus/commit/ecad3c47ed367bf0882f34c117b7509e312ab6c9)
+[2021.1.8rc1](https://github.com/prjemian/spec2nexus/releases/tag/2021.1.8rc1) | 2020-11-10 | [3abf244](https://github.com/prjemian/spec2nexus/commit/3abf24481e3a854847a35250f64f75b1a78f0b3f)
 
 ### Pull Requests
 
@@ -38,6 +41,8 @@ issue | date | title
 
 commit | date | message
 -----  |  -----  |  -----
+[ecad3c4](https://github.com/prjemian/spec2nexus/commit/ecad3c47ed367bf0882f34c117b7509e312ab6c9) | 2020-11-10 | 2021.1.8rc2
+[3abf244](https://github.com/prjemian/spec2nexus/commit/3abf24481e3a854847a35250f64f75b1a78f0b3f) | 2020-11-10 | 2021.1.8rc1
 [064fae0](https://github.com/prjemian/spec2nexus/commit/064fae0cdd671e0a707bc9f227f7a521bed66233) | 2020-11-10 | Merge pull request #224 from prjemian/223-QA-Codacy
 [f3a94c4](https://github.com/prjemian/spec2nexus/commit/f3a94c438471775d3119c2303a83446f468e04cb) | 2020-11-10 | QA #223 Codacy more
 [766504b](https://github.com/prjemian/spec2nexus/commit/766504b63f0703abc502ce43ab21757d87e98858) | 2020-11-10 | QA #223 Codacy dribbles more in
