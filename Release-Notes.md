@@ -1,5 +1,6 @@
 starts with 2017.0711.0 release
 
+* release: [[2021.2.2|releasenotes__2021_2_2]] 2022.09.06
 * release: [[2021.2.1|releasenotes__2021_2_1]] 2022.05.26
 * release: [[2021.2.0|releasenotes__2021_2_0]] 2022.03.17
 * release: [[2021.1.8|releasenotes__2021_1_8]] 2020.11.10
