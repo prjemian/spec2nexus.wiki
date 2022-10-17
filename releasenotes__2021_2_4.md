@@ -1,21 +1,22 @@
-## 2021.2.4 pre-release
+## 2021.2.4
 
-* **date/time**: 2022-10-14 22:51:29.004158
+* **date/time**: 2022-10-17 00:23:26.810225
 * **release**: [2021.2.4](https://github.com/prjemian/spec2nexus/releases/tag/2021.2.4)
 * **documentation**: https://prjemian.github.io/spec2nexus/
 * **milestone**: [2021.2.4](https://api.github.com/repos/prjemian/spec2nexus/milestones/28)
 
 section | quantity
 ---  |  ---
-[New Tags](#tags) | 2
-[Pull Requests](#pull-requests) | 3
+[New Tags](#tags) | 3
+[Pull Requests](#pull-requests) | 4
 [Issues](#issues) | 2
-[Commits](#commits) | 10
+[Commits](#commits) | 13
 
 ### Tags
 
 tag | date | commit
 ---  |  ---  |  ---
+[2021.2.4](https://github.com/prjemian/spec2nexus/releases/tag/2021.2.4) | 2022-10-15 | [7a9a2ae](https://github.com/prjemian/spec2nexus/commit/7a9a2ae27af0157b7812efe5e2ba549f9f4e86fa)
 [2021.2.4rc1](https://github.com/prjemian/spec2nexus/releases/tag/2021.2.4rc1) | 2022-10-15 | [40b631c](https://github.com/prjemian/spec2nexus/commit/40b631cd3888794d043ea28d2748c2f3264a0c18)
 [2021.2.3](https://github.com/prjemian/spec2nexus/releases/tag/2021.2.3) | 2022-09-19 | [cab2bed](https://github.com/prjemian/spec2nexus/commit/cab2bed73458f805b2787bf8bd4f0468e11f4171)
 
@@ -23,6 +24,7 @@ tag | date | commit
 
 pull request | date | state | title
 ---  |  ---  |  ---  |  ---
+[#293](https://github.com/prjemian/spec2nexus/pull/293) | 2022-10-15 | merged | DOC landing page
 [#292](https://github.com/prjemian/spec2nexus/pull/292) | 2022-10-15 | merged | adjust the packaging for extra files
 [#291](https://github.com/prjemian/spec2nexus/pull/291) | 2022-10-15 | merged | drop support for Python 3.7
 [#288](https://github.com/prjemian/spec2nexus/pull/288) | 2022-09-19 | merged | repair the documentation workflow
@@ -38,6 +40,9 @@ issue | date | label(s) | title
 
 commit | date | message
 ---  |  ---  |  ---
+[e52107d](https://github.com/prjemian/spec2nexus/commit/e52107db239ba3359c5a38caf230876a910b8681) | 2022-10-15 | Merge pull request #293 from prjemian/badging
+[30e2600](https://github.com/prjemian/spec2nexus/commit/30e26005b086c047674f60bbd98872158401a15f) | 2022-10-15 | DOC landing page
+[7a9a2ae](https://github.com/prjemian/spec2nexus/commit/7a9a2ae27af0157b7812efe5e2ba549f9f4e86fa) | 2022-10-15 | DOC 2021.2.4
 [6af0bee](https://github.com/prjemian/spec2nexus/commit/6af0bee148ad8016435343d01d325a4d89d09701) | 2022-10-15 | Merge pull request #292 from prjemian/290-package-extra-files
 [1a13cb6](https://github.com/prjemian/spec2nexus/commit/1a13cb6255f1a37c56be532ed2623c67f9d97bfe) | 2022-10-15 | PKG #290 sort
 [40b631c](https://github.com/prjemian/spec2nexus/commit/40b631cd3888794d043ea28d2748c2f3264a0c18) | 2022-10-15 | PKG #290 adjust the packaging for extra files
