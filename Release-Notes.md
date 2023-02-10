@@ -1,3 +1,4 @@
+* release: [[2021.2.6|releasenotes__2021_2_6]] 2023.02.10
 * release: [[2021.2.5|releasenotes__2021_2_5]] 2022.12.22
 * release: [[2021.2.4|releasenotes__2021_2_4]] 2022.10.15
 * release: [[2021.2.2|releasenotes__2021_2_2]] 2022.09.06
